@@ -5,6 +5,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      - run: unzip -o begula-visuals-src.zip
+      - run: test -f src/main/java/begula/Begula.java && test -f src/main/resources/fabric.mod.json
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
